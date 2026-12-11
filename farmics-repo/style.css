@@ -1,0 +1,155 @@
+ul{
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+
+}
+ul{ 
+    list-style:none;
+    justify-content: flex-end;
+}
+
+nav ul li{
+    align-items: center;
+}
+
+ul li a{font-size: 35px;
+    text-decoration: none;
+    color:black;
+
+}
+
+ul{
+    display: flex;
+}
+
+.banner class{
+    width: 100%;
+    height: 500px;
+    border-radius: 15px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+nav img{
+    width: 200px;
+    height: 200px;
+}
+
+.about-section{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 75px;
+
+}
+
+.about-section img{
+    width: 350px;
+    height: 350px;
+    border-radius: 15px;
+
+}
+
+button{
+    background-color: rgb(240, 236, 236);
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+button:hover{
+    background-color: #ccc500;
+    color: rgb(255, 0, 0);
+}
+
+
+/* Footer Section */
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 40px 20px 10px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box {
+    width: 250px;
+}
+
+.footer-box h2 {
+    color: #00bcd4;
+    margin-bottom: 16px;
+}
+
+.footer-box p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Copyright Section */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #ffffff;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.footer-box ul {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-box ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.footer-box ul li a:hover{
+    color: yellow;
+}
+
+./FARMICS AGRO SOLUTIONS {
+    text-align: center;
+
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+}
